@@ -15,7 +15,6 @@ The default bind address is `127.0.0.1` to keep first runs safe. Change it only 
 ## Quick Start
 
 ```powershell
-cd "C:\Users\chenn\OneDrive\Documents\New project\ai-honeypot"
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m ai_honeypot run
